@@ -6,12 +6,12 @@
 
 We use HTTP GET method to receive the callback url.
 
-`www.umji.sjtu.edu.cn/student/user/jiaccount?url=http%3A%2F%2Fwww.github.com%2F`
+`http://www.umji.sjtu.edu.cn/student/user/jiaccount?url=http%3A%2F%2Fwww.github.com%2F`
 
 (The url above is parsed by PHP urlencode function)
 
 You can add your custom http query, for example:
 
-`www.umji.sjtu.edu.cn/student/user/jiaccount?url=http%3A%2F%2Fwww.github.com%2F?xx=yy`
+`http://www.umji.sjtu.edu.cn/student/user/jiaccount?url=http%3A%2F%2Fwww.github.com%2F?xx=yy`
 
 ## Return
