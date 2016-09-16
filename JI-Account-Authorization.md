@@ -16,8 +16,19 @@ You can add your custom http query, for example:
 
 The url will be checked by PHP function `filter_var($url, FILTER_VALIDATE_URL)`
 
+## Return
+
 If you pass an illegal url, we will return the message:
 
 `url validation failed!`
 
-## Return
+If the user login through JAccount successfully, we will return the data through HTTP GET method to the url you provided.
+
+The data format is shown below:
+
+| Key        | Value             |
+| ---------- |:-----------------:|
+| result     | "success"         | 
+| jaccount   | JAccount username | 
+| user_id    | SJTU ID           | 
+| name       | Chinese name      | 
