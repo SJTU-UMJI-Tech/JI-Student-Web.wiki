@@ -6,13 +6,13 @@
 
 We use HTTP GET method to receive the callback url.
 
-`http://www.umji.sjtu.edu.cn/student/user/jiaccount?url=http%3A%2F%2Fwww.github.com%2F`
+`http://www.umji.sjtu.edu.cn/student/user/jiaccount?url=https%3A%2F%2Fwww.github.com%2F`
 
 (The url above is parsed by PHP function `urlencode`)
 
 You can add your custom http query, for example:
 
-`http://www.umji.sjtu.edu.cn/student/user/jiaccount?url=http%3A%2F%2Fwww.github.com%2F?xx=yy`
+`http://www.umji.sjtu.edu.cn/student/user/jiaccount?url=https%3A%2F%2Fwww.github.com%2F?xx=yy`
 
 The url will be checked by PHP function `filter_var($url, FILTER_VALIDATE_URL)`
 
@@ -32,3 +32,17 @@ The data format is shown below:
 | jaccount   | JAccount username | 
 | user_id    | SJTU ID           | 
 | name       | Chinese name      | 
+
+For example:
+
+`https://github.com/?result=success&jaccount=github&user_id=100000000000&name=XXX`
+
+If the authorization is failed, you will only receive the following data:
+
+| Key        | Value             |
+| ---------- |:-----------------:|
+| result     | "fail"            | 
+
+For example:
+
+`https://github.com/?result=fail`
