@@ -8,7 +8,7 @@ We use HTTP GET method to receive the callback url.
 
 `http://www.umji.sjtu.edu.cn/student/user/jiaccount?url=https%3A%2F%2Fwww.github.com%2F`
 
-(The url above is parsed by PHP function `urlencode`)
+(The query in the url above is parsed by PHP function `urlencode`)
 
 You can add your custom http query, for example:
 
