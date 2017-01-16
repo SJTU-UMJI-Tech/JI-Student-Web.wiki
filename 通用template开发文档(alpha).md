@@ -35,3 +35,31 @@ var config = {
 }]
 ```
 body数组中的每个元素将作为独立的内容插入ibox，元素间会添加一条横线`<hr>`
+
+## modal 模板
+modal是一个常用的模态框/对话框模板，可以在button等元素上绑定直接使用
+```
+<button id="btn-agree" class="btn btn-primary" type="button" data-toggle="modal" data-target="#modal-agree">
+```
+其配置如下
+```
+config = {
+    "id": "modal-agree", // 插入元素的id
+    "header": {"title": "Confirmation"}, // 标题
+    "body": [{
+        "html": "<h3><strong>I've read the terms of service and I agreed about all of the items.</strong></h3>"
+    }], // 和ibox一致
+    "footer": [{
+        "button": { // 添加一个按钮
+            "id": "modal-agree-btn-close", "text": "Close", // 文本内容
+            "type": "white", // 按钮类型，这里会转为btn btn-white
+            "close": true // 是否可以用来关闭modal
+        }
+    }, {
+        "button": {
+            "id": "modal-agree-btn-confirm", "text": "Confirm",
+            "type": "primary", "href": "<?php echo base_url();?>" // 超链接
+        }
+    }]
+};
+```
