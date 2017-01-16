@@ -39,7 +39,7 @@ var html    = template(context);
 ```
 if只能判断condition1这个索引是否存在，而不能和其他变量进行比较
 
-## with
+### with
 
 ```
 {{#with condition}}
@@ -48,7 +48,7 @@ if只能判断condition1这个索引是否存在，而不能和其他变量进�
 ```
 with的好处是可以在块中直接访问condition的子属性，同时可以用`{{this}}`获取condition本身
 
-## each
+### each
 ```
 {{#each value}}
 
