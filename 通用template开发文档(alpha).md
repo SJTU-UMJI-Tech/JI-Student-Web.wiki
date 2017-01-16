@@ -28,6 +28,7 @@ var config = {
     "data": <?php echo $terms_body?> // data属性将作为参数传入自定义template中
 }, {
     "center": true, // 是否居中
-    "html": '<button id="btn-agree" class="btn btn-primary" type="button" data-toggle="modal" data-target="#modal-agree"><i class="fa fa-check"></i>&nbsp;Agree</button>' // 指定html属性后，将直接插入html
+    "html": '<button id="btn-agree" class="btn btn-primary" type="button" data-toggle="modal" data-target="#modal-agree">'+
+            '<i class="fa fa-check"></i>&nbsp;Agree</button>' // 指定html属性后，将直接插入html
 }]
 ```
