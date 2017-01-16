@@ -4,6 +4,23 @@
 
 [CSS详细教程传送门](http://www.w3school.com.cn/css/index.asp)
 
+## 标签选择器
+所有html元素都有标签，通过标签可以选择元素
+```
+<div><p>text</p></div>
+<div>example</div>
+<p>text-2</p>
+css: div /*选择所有标签为div的元素，第一个元素为<div><p>text</p></div>，第二个为<div>example</div>*/
+jQuery: $("div") /*同上*/
+css: p /*选择<p>text</p>和<p>text-2</p>*/
+jQuery: $("p") /*同上*/
+css: div p /*选择<p>text</p>*/
+jQuery: $("div p") /*同上*/
+```
+
+## 上下文选择器
+上下文选择器通过在多个选择器之间加一个空格来选择子元素，先选择匹配第一个选择器的所有元素，然后在这些元素中应用第二次选择器，直到应用全部选择器，具体例子参见上面的标签选择器，不再赘述
+
 ## id选择器
 在所有html元素上都可以加入id属性，选择时在前面加上#即可
 ```
@@ -33,3 +50,7 @@ css: .example-class-1.example-class-2 {...} /*返回第一个元素*/
 jQuery: $(".example-class-1.example-class-2") /*同上*/
 ```
 若选择到多个元素，css将应用到每个元素，jQuery也将对每个元素进行操作，也可以使用each进行遍历（请参见jQuery事件简易入门）
+
+
+
+
