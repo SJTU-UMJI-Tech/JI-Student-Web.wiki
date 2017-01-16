@@ -10,7 +10,7 @@
 <div><p>text</p></div>
 <div>example</div>
 <p>text-2</p>
-css: div /*选择所有标签为div的元素，第一个元素为<div><p>text</p></div>，第二个为<div>example</div>*/
+css: div /*选择<div><p>text</p></div>和<div>example</div>*/
 jQuery: $("div") /*同上*/
 css: p /*选择<p>text</p>和<p>text-2</p>*/
 jQuery: $("p") /*同上*/
