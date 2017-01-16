@@ -26,12 +26,13 @@ If the user login through JAccount successfully, we will return the data through
 
 The data format is shown below:
 
-| Key        | Value             |
-| ---------- |:-----------------:|
-| result     | "success"         | 
-| jaccount   | JAccount username | 
-| user_id    | SJTU ID           | 
-| name       | Chinese name      | 
+| Key        | Value                   |
+| ---------- |:-----------------------:|
+| result     | "success"               | 
+| jaccount   | JAccount username       | 
+| user_id    | SJTU ID                 | 
+| user_name  | Chinese name            | 
+| user_type  | "student"/"faculty"/etc | 
 
 For example:
 
